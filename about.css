@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Gravitas+One&family=Macondo&family=Oleo+Script:wght@400;700&family=Poppins:wght@100;300;400&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+.heading{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+}
+.heading h1{
+    font-size: 50px;
+    color:black;
+    margin-bottom: 25px;
+    position: relative;
+    font-family: "Garamond", sans-serif;
+    font-weight: bolder;
+}
+.heading h1::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    display: block;
+    margin: 0 auto;
+    background-color: black;
+}
+.heading p{
+    font-size: 22px;
+    color:black;
+    margin-bottom: 35px;
+    font-family: "Oleo Script", sans-serif;
+    font-weight: bolder;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.about-img{
+    flex: 1;
+    margin-right: 40px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+.about-img img{
+    max-width:100%;
+    height: auto;
+    display: block;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.about-img:hover img{
+    transform: scale(1.2);
+}
+.about-content{
+    flex: 1;
+}
+.about-content h2{
+    font-size: 25px;
+    margin-bottom: 15px;
+    color:black;
+    font-family: "Poppins", sans-serif;
+    font-weight: bolder;
+}
+.about-content p{
+    font-size: 15px;
+    line-height: 1.5;
+    color: black;
+    font-family: "Macondo", sans-serif;
+    font-weight: bold;
+    text-align: justify;
+}
+#p-contd{
+    font-size: 15px;
+    line-height: 1.5;
+    color: black;
+    font-family: "Macondo", sans-serif;
+    font-weight: bold;
+    text-align: justify;
+}
+.activity{
+    text-align: center;
+    padding: 20px;
+}
+.activity h2{
+    font-size: 35px;
+    color:black;
+    font-family: "Garamond", sans-serif;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+.services{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px auto;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 35px;
+    /* margin: 30px; */
+}
+.services span{
+    padding: 25px 15px;
+}
+.services h3{
+    font-family:"Garamond", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+.services p{
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: bolder;
+}
+.about-content .read-more{
+    display: inline-block;
+    background-color:rgba(255, 0, 0, 0.5);
+    padding: 5px 10px;
+    color: black;
+    font-size: 15px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: 0.3s ease;
+    border-radius: 25px;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: bold;
+}
+.about-content .read-more:hover{
+    background-color: rgba(0, 0, 255, 0.3);
+}
+.testimony{
+    display: flex;
+    width: auto;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.contaner{
+    width: 1200px auto;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    grid-gap: 20px;
+    box-sizing: border-box;
+    padding: 20px;
+}
+.contaner .box{
+    position: relative;
+    padding: 80px 40px 40px;
+    transition: 0.5s;
+    text-align: center;
+    background: white;
+}
+.contaner .box:hover{
+    background: rgba(255, 0, 0, 0.5);
+}
+.contaner .box p{
+    margin: 0;
+    padding: 0;
+    transition: 0.5s;
+    font-family: "Oleo Script", sans-serif;
+    font-size: 18px;
+    font-weight: bolder;
+    text-align: justify;
+}
+.contaner .box h4{
+    margin: 20px 0 0;
+    padding: 0;
+    transition: 0.5s;
+    font-size: 18px;
+    font-family: "Macondo", sans-serif;
+    font-weight: bolder;
+    line-height: 20px;
+    text-transform: uppercase;
+}
+.contaner .box h4 span{
+    font-size: 14px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+    font-style: italic;
+    color: #c5c5c5;
+    transition: 0.5s;
+}
+.contaner .box:hover p,
+.contaner .box:hover h4,
+.contaner .box:hover h4 span{
+    color: white;
+}
+.contaner .box .imgbox img{
+    position: absolute;
+    top: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.contaner .box::before{
+    content: '';
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    width: 80px;
+    height: 80px;
+    background: url(image/Open\ quote.png);
+    background-size: cover;
+    opacity: 0.05;
+    pointer-events: none;
+    transition: 0.5s;
+}
+.contaner .box:hover:before{
+    transform: translateY(-60px);
+    opacity: 1;
+}
+.contaner .box::after{
+    content: '';
+    position: absolute;
+    bottom: 20px;
+    left: 40px;
+    width: 80px;
+    height: 80px;
+    background: url(image/quote.png);
+    background-size: cover;
+    opacity: 0.05;
+    pointer-events: none;
+    transition: 0.5s;
+}
+.contaner .box:hover:after{
+    transform: translateY(60px);
+    opacity: 1;
+}
+
+@media(max-width:800px){
+    .heading{
+        padding: 0px 20px;
+    }
+    .heading h1{
+        font-size: 35px;
+    }
+    .heading p{
+        font-size: 17px;
+        margin-bottom: 0px;
+    }
+    .container{
+        padding: 0px;
+    }
+    .about{
+        padding: 20px;
+        flex-direction: column;
+    }
+    .about-img{
+        margin-right:0px;
+        margin-bottom: 20px;
+    }
+    .about-content p{
+        padding: 0px;
+        font-size: 15px;
+    }
+    .about-content .read-more{
+        font-size: 15px;
+    }
+    .services{
+        display: inline-block;
+        background-color: none;
+    }
+    .testimony{
+        display: inline-block;
+    }
+    .contaner .imgbox img{
+        display: none;
+    }
+}
+
+
+@media (max-width:800px){}

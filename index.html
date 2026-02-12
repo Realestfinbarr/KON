@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King of Nations Church | Transforming Lives Through Christ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg id="toggle" xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="http://www.youtube.com/@kingjesusvineyard6891" target="_blank">LIVESTREAM</a></li>
+            <li><a href="about.html">THE CHURCH</a></li>
+            <li><a href="contact.html">LOCATE US</a></li>
+        </ul>
+        <ul>
+            <li class="logo"><a href="index.html"><img src="image/KJV_LOGO-removebg-preview.png" alt=""></a></li>
+            <li class="hideOnMobile"><a href="index.html">HOME</a></li>
+            <li class="hideOnMobile"><a href="http://www.youtube.com/@kingjesusvineyard6891" target="_blank">LIVESTREAM</a></li>
+            <li class="hideOnMobile"><a href="about.html">THE CHURCH</a></li>
+            <li class="hideOnMobile"><a href="contact.html">LOCATE US</a></li>
+            <li class="menu-btn" onclick=showSidebar()><a href="#"><svg id="toogle" xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+    <div class="text-box">
+            <h1>Welcome to king of nations church</h1>
+            <p>Raising Pacesetters for Christ</p>
+            <div id="hero-btn">
+                <a href="http://www.youtube.com/@kingjesusvineyard6891" target="_blank">LIVE STREAM</a>
+            </div>
+        </div>
+
+    <script>
+        function showSidebar(){
+            const sidebar=document.querySelector('.sidebar')
+            sidebar.style.display='flex'
+        }
+        function hideSidebar(){
+            const sidebar=document.querySelector('.sidebar')
+            sidebar.style.display='none'
+        }
+    </script>
+</body>
+</html>
